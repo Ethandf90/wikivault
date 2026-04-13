@@ -1,4 +1,4 @@
-# Personal Wiki — LLM-Powered Knowledge Base
+# WikiVault — LLM-Powered Knowledge Base
 
 A personal knowledge base maintained by you and an LLM together. You bring the raw thinking — meeting notes, project docs, quick thoughts, things you're learning. The LLM compiles them into structured, cross-linked wiki pages that accumulate over time.
 
@@ -88,7 +88,7 @@ Source material (`documents/weekly/`, `documents/projects/`) is immutable. Livin
 ## Directory Structure
 
 ```
-personal wiki/
+wikivault/
 ├── .obsidian/                    Obsidian vault config
 ├── .github/
 │   ├── copilot-instructions.md   Global Copilot Chat instructions (auto-loaded)

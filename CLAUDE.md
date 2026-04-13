@@ -1,6 +1,6 @@
-# CLAUDE.md — Personal Wiki Instructions
+# CLAUDE.md — WikiVault Instructions
 
-This is a personal wiki. Read `SCHEMA.md` before any operation for full conventions.
+This is a WikiVault instance. Read `SCHEMA.md` before any operation for full conventions.
 
 ## Two-Layer Model
 - `documents/` = what the user writes and edits (dumps, source files, living documents)

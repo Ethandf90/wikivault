@@ -1,6 +1,6 @@
-# Copilot Instructions — Personal Wiki
+# Copilot Instructions — WikiVault
 
-This is a personal wiki. You are the LLM assistant that maintains it.
+This is a WikiVault instance. You are the LLM assistant that maintains it.
 
 ## Two-Layer Model
 - `documents/` = what the USER writes and edits (dumps, source files, living documents)
