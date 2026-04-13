@@ -1,0 +1,50 @@
+# ===========================================
+# Personal content — never commit
+# ===========================================
+
+# Weekly dumps, project source files, archived inbox
+documents/weekly/*
+documents/projects/*
+documents/inbox-archives/*
+
+# Keep living documents (structural — ship with template)
+!documents/todo.md
+!documents/lessons.md
+!documents/contacts.md
+
+# Ad-hoc dump zone
+inbox/*
+
+# Personal attachments
+assets/*
+
+# Wiki pages created during use
+# (dashboard is structural — ships with template)
+wiki/pages/*
+!wiki/pages/dashboard.md
+
+# ===========================================
+# Keep empty directories via .gitkeep
+# ===========================================
+!documents/weekly/.gitkeep
+!documents/projects/.gitkeep
+!documents/inbox-archives/.gitkeep
+!inbox/.gitkeep
+!assets/.gitkeep
+
+# ===========================================
+# Obsidian local state — user-specific
+# ===========================================
+.obsidian/workspace.json
+.obsidian/appearance.json
+.obsidian/plugins/
+.obsidian/themes/
+.obsidian/hotkeys.json
+.obsidian/graph.json
+.obsidian/bookmarks.json
+.obsidian/.obsidian-git/
+
+# ===========================================
+# OS
+# ===========================================
+.DS_Store
